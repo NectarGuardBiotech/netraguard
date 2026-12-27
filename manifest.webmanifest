@@ -1,11 +1,11 @@
 {
- "name": "Netra by NectarGuard",
- "short_name": "Netra",
+ "name": "Mrudaksha by NectarGuard",
+ "short_name": "Mrudaksha",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#ffffff",
- "theme_color": "#ffffff",
+ "theme_color": "#1b3118",
  "icons": [
   {
    "src": "icon-192.png",
