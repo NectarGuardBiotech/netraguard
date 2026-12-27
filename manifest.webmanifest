@@ -1,6 +1,6 @@
 {
- "name": "NetraGuard by NectarGuard",
- "short_name": "NetraGuard",
+ "name": "Netra by NectarGuard",
+ "short_name": "Netra",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
